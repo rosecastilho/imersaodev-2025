@@ -1,0 +1,417 @@
+[
+  {
+    "id": "terraforming-mars",
+    "nome": "Terraforming Mars",
+    "ano-criacao": 2016,
+    "jogadores-min": 1,
+    "jogadores-max": 5,
+    "tempo": 120,
+    "descricao": "Assuma o controle de uma poderosa corporação no século 25 e lidere a missão de tornar Marte habitável. Em Terraforming Mars, você colabora para elevar a temperatura, os níveis de oxigênio e a cobertura de oceanos, mas compete ferozmente por pontos de vitória.\\n\\nUtilize cartas de projeto inovadoras para construir cidades, introduzir vida selvagem ou até mesmo arremessar asteroides. Gerencie seus recursos com sabedoria e posicione suas construções no tabuleiro para garantir seu legado como a corporação que mais contribuiu para a nova era da humanidade no Planeta Vermelho.",
+    "link": "https://meeplebr.com/product/terraforming-mars/",
+    "tags": [
+      "Estratégia",
+      "Cartas"
+    ]
+  },
+  {
+    "id": "catan",
+    "nome": "Catan",
+    "ano-criacao": 1995,
+    "jogadores-min": 3,
+    "jogadores-max": 4,
+    "tempo": 75,
+    "descricao": "Catan é o lendário jogo de estratégia e negociação onde os jogadores buscam colonizar a ilha de Catan, utilizando recursos naturais para construir estradas, assentamentos e cidades. O sucesso depende da habilidade de gerenciar a coleta de madeira, tijolo, lã, grão e minério, além de negociar astutamente com os adversários. A cada rodada, o lançamento dos dados determina quais recursos estão disponíveis, forçando os jogadores a adaptarem suas estratégias constantemente. Catan é um excelente jogo de entrada para o mundo dos jogos de tabuleiro modernos, combinando sorte e estratégia em um equilíbrio cativante que o tornou um fenômeno mundial. Seu apelo familiar e a constante interação entre os jogadores garantem que nenhuma partida seja igual à anterior, desafiando a mentalidade estratégica e a capacidade de persuasão.",
+    "link": "https://devir.com.br/catan-o-jogo/",
+    "tags": [
+      "estratégia",
+      "familiar",
+      "negociação",
+      "gateway"
+    ]
+  },
+  {
+    "id": "pandemic",
+    "nome": "Pandemic",
+    "ano-criacao": 2008,
+    "jogadores-min": 2,
+    "jogadores-max": 4,
+    "tempo": 45,
+    "descricao": "Em Pandemic, os jogadores assumem papéis especializados, como médico, cientista ou operador de quarentena, e trabalham juntos para combater quatro doenças mortais que se espalham pelo mundo. É um jogo cooperativo intenso, onde a equipe deve viajar pelo mapa, tratando infecções e descobrindo a cura antes que as pandemias fiquem fora de controle. O mecanismo de cartas de Epidemia garante que a dificuldade escale rapidamente, exigindo comunicação impecável e planejamento tático de longo prazo para evitar surtos catastróficos. A natureza cooperativa torna-o ideal para jogadores que preferem trabalhar em equipe contra o tabuleiro, criando uma experiência desafiadora e envolvente que celebra a vitória compartilhada.",
+    "link": "https://www.mundogalapagos.com.br/jogo-de-tabuleiro-pandemic/produto/PAN001",
+    "tags": [
+      "cooperativo",
+      "estratégia",
+      "temático",
+      "crise"
+    ]
+  },
+  {
+    "id": "dixit",
+    "nome": "Dixit",
+    "ano-criacao": 2008,
+    "jogadores-min": 3,
+    "jogadores-max": 8,
+    "tempo": 30,
+    "descricao": "Dixit é um charmoso jogo de contar histórias e adivinhação baseado em cartas lindamente ilustradas e surrealistas. Em cada rodada, um jogador se torna o Contador de Histórias, escolhendo uma de suas cartas e dando uma pista – que pode ser uma palavra, frase, música ou qualquer referência. Os outros jogadores, então, selecionam uma carta de sua mão que melhor se encaixe nessa pista. O objetivo é fazer com que apenas alguns jogadores adivinhem a carta correta do Contador de Histórias; se todos ou ninguém acertar, o Contador de Histórias não pontua. Este \"party game\" é perfeito para descontrair, estimulando a criatividade, a imaginação e a capacidade de interpretação subjetiva, sendo acessível para todas as idades e garantindo muitas risadas e momentos de pura inventividade visual.",
+    "link": "https://www.mundogalapagos.com.br/jogo-de-tabuleiro-criativo-dixit/produto/DIX301",
+    "tags": [
+      "party game",
+      "familiar",
+      "criatividade",
+      "cartas"
+    ]
+  },
+  {
+    "id": "carcassonne",
+    "nome": "Carcassonne",
+    "ano-criacao": 2000,
+    "jogadores-min": 2,
+    "jogadores-max": 5,
+    "tempo": 40,
+    "descricao": "Carcassonne é um clássico jogo de colocação de peças (tile placement) onde os jogadores constroem o mapa da paisagem medieval francesa, incluindo cidades, estradas, mosteiros e campos. A cada turno, o jogador compra uma peça e a adiciona à mesa, expandindo o mapa. Em seguida, ele pode optar por colocar um de seus \"meeples\" (peões) na peça recém-colocada para reivindicar uma característica. O desafio está em decidir quando e onde posicionar seus seguidores para maximizar a pontuação ao completar essas características. Este jogo é conhecido por suas regras simples, mas profundidade estratégica satisfatória, tornando-o um excelente jogo de entrada que agrada tanto a novatos quanto a jogadores experientes que apreciam a construção de território de forma pacífica.",
+    "link": "https://devir.com.br/carcassonne-nova-capa/",
+    "tags": [
+      "tile placement",
+      "familiar",
+      "estratégia",
+      "território"
+    ]
+  },
+  {
+    "id": "ticket-to-ride",
+    "nome": "Ticket to Ride",
+    "ano-criacao": 2004,
+    "jogadores-min": 2,
+    "jogadores-max": 5,
+    "tempo": 45,
+    "descricao": "Ticket to Ride é um jogo de aventura de trem fácil de aprender e rápido de jogar. O objetivo é coletar e jogar conjuntos de cartas coloridas de vagões para reivindicar rotas ferroviárias entre cidades na América do Norte. Pontos são marcados tanto pela colocação das rotas quanto pelo cumprimento de Bilhetes de Destino secretos, que conectam cidades distantes. Os jogadores devem equilibrar a expansão de sua rede ferroviária com a necessidade de bloquear os planos dos oponentes. Este jogo é um marco no gênero de jogos de tabuleiro modernos devido à sua jogabilidade acessível, arte vibrante e a tensão crescente à medida que as rotas se tornam escassas, sendo ideal para famílias e novos jogadores que buscam um desafio tático leve.",
+    "link": "https://www.mundogalapagos.com.br/jogo-de-tabuleiro-ticket-to-ride/produto/TTR001",
+    "tags": [
+      "familiar",
+      "set collection",
+      "rotas",
+      "estratégia"
+    ]
+  },
+  {
+    "id": "azul",
+    "nome": "Azul",
+    "ano-criacao": 2017,
+    "jogadores-min": 2,
+    "jogadores-max": 4,
+    "tempo": 30,
+    "descricao": "Azul é um jogo de estratégia abstrato e visualmente deslumbrante, onde os jogadores atuam como artistas de azulejos, decorando as paredes do Palácio Real de Évora. Os jogadores coletam azulejos coloridos de Fábricas compartilhadas, com o objetivo de completar padrões e acumular pontos. A mecânica central de \"drafting\" de azulejos é tática e punitiva, pois qualquer azulejo não utilizado se torna \"lixo\" e resulta em pontos negativos. A beleza de Azul reside na simplicidade de suas regras combinada com a profundidade da escolha tática e a interação de \"pegar e passar\" que afeta diretamente os oponentes. Vencedor de inúmeros prêmios, é um jogo ideal para quem aprecia quebra-cabeças visuais e planejamento estratégico de curto prazo, sendo rápido e altamente rejogável.",
+    "link": "https://www.mundogalapagos.com.br/jogo-de-tabuleiro-azul/produto/AZU001",
+    "tags": [
+      "abstrato",
+      "estratégia",
+      "padrões",
+      "familiar"
+    ]
+  },
+  {
+    "id": "wingspan",
+    "nome": "Wingspan",
+    "ano-criacao": 2019,
+    "jogadores-min": 1,
+    "jogadores-max": 5,
+    "tempo": 60,
+    "descricao": "Wingspan é um jogo competitivo de construção de motor (engine-building) e coleção de cartas, focado no mundo dos pássaros. Os jogadores são entusiastas, pesquisadores, ornitólogos e colecionadores que buscam atrair as melhores aves para seus habitats. O coração do jogo é jogar cartas de pássaros que ativam cadeias de efeitos poderosos nos três habitats do tabuleiro: floresta, campo e água. Conforme você povoa seus habitats, as ações neles se tornam mais fortes. Este jogo é notável por sua temática relaxante, componentes de alta qualidade (incluindo dados de comedouro e ovos em miniatura) e pela estratégia de médio peso que recompensa a sinergia entre as cartas. É perfeito para quem procura um Eurogame estratégico e agradável.",
+    "link": "https://grokgames.com.br/loja/wingspan/",
+    "tags": [
+      "engine building",
+      "cartas",
+      "estratégia",
+      "coleção"
+    ]
+  },
+  {
+    "id": "scythe",
+    "nome": "Scythe",
+    "ano-criacao": 2016,
+    "jogadores-min": 1,
+    "jogadores-max": 5,
+    "tempo": 120,
+    "descricao": "Scythe é um jogo assimétrico de estratégia de médio-pesado, ambientado em uma realidade alternativa dos anos 1920 na Europa Oriental, onde mechs gigantes dominam a paisagem. Os jogadores representam uma das facções que buscam fortuna e reivindicar o controle do misterioso \"The Factory\". O jogo combina elementos de engine-building, controle de área e combate tático. A mecânica central é a \"Roda de Ação\", onde o jogador seleciona uma coluna para realizar duas ações (uma superior e uma inferior), incentivando a eficiência e o planejamento estratégico. Scythe é renomado por sua produção artística impecável, a interação tensa mas não destrutiva, e a variedade de caminhos para a vitória, apelando tanto a fãs de jogos Euro quanto a temáticos.",
+    "link": "https://www.mundogalapagos.com.br/jogo-de-tabuleiro-scythe/produto/SCY001",
+    "tags": [
+      "estratégia",
+      "eurogame",
+      "controle de área",
+      "assimetria"
+    ]
+  },
+  {
+    "id": "7-wonders",
+    "nome": "7 Wonders",
+    "ano-criacao": 2010,
+    "jogadores-min": 3,
+    "jogadores-max": 7,
+    "tempo": 30,
+    "descricao": "7 Wonders é um rápido e popular jogo de cartas de construção de civilizações baseado na mecânica de drafting. Os jogadores competem para construir uma das sete Maravilhas do Mundo Antigo, desenvolvendo sua civilização através de avanços militares, científicos, econômicos e culturais. Em cada uma das três eras, os jogadores escolhem uma carta de sua mão e a passam para o vizinho (drafting), garantindo que a decisão de um jogador afete diretamente os outros. O jogo se destaca por ser jogado simultaneamente, minimizando o tempo de inatividade. Sua alta contagem de jogadores e a necessidade de planejar as três eras em conjunto, enquanto monitora os vizinhos, o tornam um favorito para grupos grandes que procuram um jogo estratégico e dinâmico.",
+    "link": "https://www.mundogalapagos.com.br/boardgame-7-wonders-2-edicao/produto/7WO201",
+    "tags": [
+      "drafting",
+      "cartas",
+      "civilização",
+      "estratégia"
+    ]
+  },
+  {
+    "id": "root",
+    "nome": "Root",
+    "ano-criacao": 2018,
+    "jogadores-min": 2,
+    "jogadores-max": 4,
+    "tempo": 45,
+    "descricao": "Root é um jogo de guerra e aventura assimétrico ambientado em um vasto e selvagem bosque, onde facções de animais lutam pelo controle. O principal atrativo de Root é a extrema assimetria; cada facção (como a Marquesa de Gato, a Dinastia Eyrie, ou a Aliança da Floresta) joga com regras e objetivos completamente diferentes. Enquanto a Marquesa foca na produção industrial, a Dinastia Eyrie deve seguir um plano rígido de construção. Essa diferença radical de jogabilidade exige que os jogadores não apenas dominem sua própria facção, mas também entendam como explorar as fraquezas dos oponentes. É um jogo altamente estratégico e tático, recompensando a rejogabilidade e a mestria de seus complexos sistemas assimétricos.",
+    "link": "https://meeplebr.com/product/root/",
+    "tags": [
+      "assimetria",
+      "controle de área",
+      "guerra",
+      "estratégia"
+    ]
+  },
+  {
+    "id": "great-western-trail",
+    "nome": "Great Western Trail",
+    "ano-criacao": 2016,
+    "jogadores-min": 2,
+    "jogadores-max": 4,
+    "tempo": 100,
+    "descricao": "Great Western Trail é um Eurogame complexo que combina gerenciamento de mão, construção de rotas e alocação de trabalhadores. Os jogadores são rancheiros do século XIX que conduzem seu gado do Texas até Kansas City, onde vendem seus rebanhos para enviá-los de trem até Nova York. A cada jornada, os jogadores melhoram seu deck de gado, constroem edifícios para ganhar ações adicionais e contratam trabalhadores. A estratégia reside em otimizar o caminho para Kansas City, aprimorando o motor de jogo enquanto se lida com os perigos do oeste. É um desafio profundo e satisfatório, conhecido por seu sistema de pontuação multifacetado e pela tensão constante entre melhorar o deck e progredir no tabuleiro.",
+    "link": "https://www.mundogalapagos.com.br/great-western-trail-2a-edi%C3%A7%C3%A3o/produto/GWT001",
+    "tags": [
+      "eurogame",
+      "gerenciamento de mão",
+      "estratégia",
+      "rotas"
+    ]
+  },
+  {
+    "id": "gloomhaven",
+    "nome": "Gloomhaven",
+    "ano-criacao": 2017,
+    "jogadores-min": 1,
+    "jogadores-max": 4,
+    "tempo": 90,
+    "descricao": "Gloomhaven é um jogo colossal de estratégia tática e combate narrativo em masmorras. É um jogo estilo Legacy, o que significa que as ações dos jogadores têm consequências permanentes no mundo e nas regras. Os jogadores assumem o papel de mercenários em um mundo de fantasia sombrio, explorando masmorras através de um sistema inovador de combate baseado em cartas, onde cada carta possui duas habilidades distintas, forçando escolhas táticas constantes sobre poder versus exaustão. Com centenas de cenários, personagens desbloqueáveis, e um rico enredo ramificado, Gloomhaven oferece uma campanha épica que pode levar centenas de horas para ser concluída, sendo um dos mais aclamados 'dungeon crawlers' do mercado.",
+    "link": "https://www.mundogalapagos.com.br/gloomhaven/produto/GLH001",
+    "tags": [
+      "legacy",
+      "cooperativo",
+      "tático",
+      "fantasia"
+    ]
+  },
+  {
+    "id": "codenames",
+    "nome": "Codenames (ou Código Secreto)",
+    "ano-criacao": 2015,
+    "jogadores-min": 2,
+    "jogadores-max": 8,
+    "tempo": 15,
+    "descricao": "Codenames é um jogo de palavras e dedução jogado em equipes. Duas equipes competem para serem as primeiras a fazer contato com todos os seus agentes. Vinte e cinco cartas de Palavra-chave estão na mesa em uma grade 5x5. Cada equipe tem um Mestre Espião que sabe qual palavra corresponde a qual agente (azul ou vermelho). Os Mestres Espiões se revezam dando pistas de uma única palavra que pode se relacionar com múltiplas palavras no tabuleiro. Os colegas de equipe tentam adivinhar as palavras corretas, mas devem evitar tocar nos agentes da equipe adversária e, crucialmente, evitar o perigoso Assassino. Codenames é um \"party game\" cerebral que exige pensamento lateral e comunicação eficaz sob pressão, sendo rápido, envolvente e acessível.",
+    "link": "https://devir.com.br/codigo-secreto/",
+    "tags": [
+      "party game",
+      "dedução",
+      "palavras",
+      "times"
+    ]
+  },
+  {
+    "id": "spirit-island",
+    "nome": "Spirit Island",
+    "ano-criacao": 2017,
+    "jogadores-min": 1,
+    "jogadores-max": 4,
+    "tempo": 120,
+    "descricao": "Spirit Island é um jogo cooperativo de estratégia pesada, onde os jogadores assumem o papel de espíritos da natureza defendendo sua ilha de invasores colonizadores. Cada espírito possui poderes elementais e mecânicas de jogo únicas (assimetria), focando em assustar os invasores ou erradicá-los. O desafio está na forma como os invasores se expandem e constroem sistematicamente, exigindo que os espíritos trabalhem juntos para gerenciar a ameaça em constante crescimento. Conforme os espíritos crescem em poder, eles desbloqueiam novas habilidades e ganham mais energia para conjurar feitiços. É aclamado por sua temática reversa (defendendo a natureza em vez de colonizar) e pela profundidade tática das interações entre os espíritos e a ameaça crescente.",
+    "link": "https://grokgames.com.br/loja/spirit-island/",
+    "tags": [
+      "cooperativo",
+      "estratégia",
+      "assimetria",
+      "fantasia"
+    ]
+  },
+  {
+    "id": "splendor",
+    "nome": "Splendor",
+    "ano-criacao": 2014,
+    "jogadores-min": 2,
+    "jogadores-max": 4,
+    "tempo": 30,
+    "descricao": "Splendor é um jogo rápido e elegante de coleção de fichas e construção de motores. Os jogadores assumem o papel de ricos mercadores da Renascença, coletando gemas (representadas por fichas pesadas e satisfatórias) para adquirir cartas de desenvolvimento. Essas cartas não apenas fornecem pontos de prestígio, mas também se tornam bônus permanentes que reduzem o custo de cartas futuras. O objetivo é ser o primeiro a alcançar 15 pontos de prestígio, muitas vezes atraindo a atenção de Nobres (bônus de pontos). Splendor é um jogo de \"motor\" muito direto, excelente para introduzir novos jogadores ao conceito de encadeamento de ações e otimização de recursos, sendo altamente competitivo e com grande rejogabilidade.",
+    "link": "https://ludopedia.com.br/jogo/splendor",
+    "tags": [
+      "engine building",
+      "set collection",
+      "familiar",
+      "estratégia"
+    ]
+  },
+  {
+    "id": "king-of-tokyo",
+    "nome": "King of Tokyo",
+    "ano-criacao": 2011,
+    "jogadores-min": 2,
+    "jogadores-max": 6,
+    "tempo": 30,
+    "descricao": "King of Tokyo coloca os jogadores no papel de monstros gigantes (Kaiju) que estão atacando Tóquio para se tornarem o único e verdadeiro Rei. O jogo usa um mecanismo de rolagem de dados no estilo Yahtzee. A cada turno, os jogadores jogam seis dados, podendo rerrolar até duas vezes para tentar obter combinações que concedam pontos de vitória, curam, geram energia ou causam dano. A tensão principal reside na decisão de entrar em Tóquio – o que garante pontos, mas te torna alvo de todos os outros monstros. King of Tokyo é um jogo temático de combate direto, rápido e caótico, sendo perfeito para grupos que buscam diversão com dados e eliminação de adversários em um ambiente de \"smash-up\" leve e energético.",
+    "link": "https://www.burobrasil.com/produtos/kingoftokyo/",
+    "tags": [
+      "dice rolling",
+      "combate",
+      "party game",
+      "temático"
+    ]
+  },
+  {
+    "id": "agricola",
+    "nome": "Agricola: Edição Revisada",
+    "ano-criacao": 2016,
+    "jogadores-min": 1,
+    "jogadores-max": 4,
+    "tempo": 120,
+    "descricao": "Agricola é um icônico Eurogame de alocação de trabalhadores, no qual os jogadores começam com pouco e buscam desenvolver uma fazenda autossuficiente e próspera. Ambientado na Europa rural do século XVII, o jogo exige que os jogadores tomem decisões difíceis sobre como usar seus poucos trabalhadores para arar campos, semear, criar animais, coletar madeira e, crucialmente, garantir comida suficiente para alimentar sua família. O elemento de \"Engine Building\" reside em melhorar a casa e as habilidades dos trabalhadores. É conhecido pela pressão constante pela subsistência (o famoso \"motivo da fome\") e pela enorme variedade estratégica oferecida por suas centenas de cartas de Ocupações e Aprimoramentos, garantindo um desafio cerebral e altamente recompensador. A edição revisada atualizou e equilibrou a jogabilidade, as novas artes e componentes deixaram o jogo mais moderno",
+    "link": "https://www.mundogalapagos.com.br/agricola-edicao-revisada/produto/AGR001",
+    "tags": [
+      "eurogame",
+      "alocação de trabalhadores",
+      "estratégia",
+      "recursos"
+    ]
+  },
+  {
+    "id": "mansions-of-madness-2e",
+    "nome": "Mansions of Madness (2ª Edição)",
+    "ano-criacao": 2016,
+    "jogadores-min": 1,
+    "jogadores-max": 5,
+    "tempo": 150,
+    "descricao": "Mansions of Madness é um jogo de aventura cooperativo de horror e mistério ambientado no universo de H.P. Lovecraft. Os jogadores assumem o papel de Investigadores que exploram locais sinistros (mansões, ruas escuras, etc.), coletando pistas e lutando contra criaturas profanas para desvendar um mistério. A segunda edição utiliza um aplicativo digital obrigatório para gerenciar o mapa, os monstros, o neblina de guerra e os eventos narrativos, eliminando a necessidade de um Overlord humano. Isso cria uma experiência imersiva e altamente atmosférica, focada na narrativa e na resolução de quebra-cabeças sob a pressão da loucura crescente. É uma excelente escolha para quem busca uma experiência de \"dungeon crawl\" focada em história e terror temático.",
+    "link": "https://ludopedia.com.br/jogo/mansions-of-madness-second-edition",
+    "tags": [
+      "cooperativo",
+      "temático",
+      "horror",
+      "app-assisted"
+    ]
+  },
+  {
+    "id": "decrypto",
+    "nome": "Decrypto",
+    "ano-criacao": 2018,
+    "jogadores-min": 3,
+    "jogadores-max": 8,
+    "tempo": 30,
+    "descricao": "Decrypto é um jogo de dedução e comunicação em equipe, muitas vezes aclamado como o sucessor mais cerebral de Codenames. Duas equipes competem para interceptar as mensagens codificadas da equipe adversária. Cada equipe possui quatro palavras secretas, e o objetivo é transmitir pistas que permitam aos seus colegas de equipe decifrar um código numérico associado a essas palavras, sem revelar pistas óbvias para oponentes. Se a equipe adversária conseguir interceptar duas das suas mensagens, ela vence; se você falhar em comunicar sua própria mensagem duas vezes, você perde. O jogo é tenso, exigindo que as pistas sejam associativas o suficiente para a sua equipe, mas abstratas o suficiente para confundir os espiões inimigos.",
+    "link": "https://www.mundogalapagos.com.br/decrypto-5th-anniversary-edition/produto/DCR101",
+    "tags": [
+      "party game",
+      "dedução",
+      "palavras",
+      "times"
+    ]
+  },
+  {
+    "id": "blood-rage",
+    "nome": "Blood Rage",
+    "ano-criacao": 2015,
+    "jogadores-min": 2,
+    "jogadores-max": 4,
+    "tempo": 60,
+    "descricao": "Blood Rage é um jogo temático e tático de controle de área, ambientado no Ragnarök, o fim apocalíptico do mundo Viking. Os jogadores controlam clãs Vikings que buscam glória antes que o mundo acabe. O jogo utiliza a mecânica de drafting de cartas na preparação de cada era, permitindo que os jogadores escolham as melhorias de combate, missões secretas e habilidades de monstros que irão usar. O combate é direto e brutal, mas o verdadeiro desafio é pontuar não apenas por vitórias, mas também por saques e até mesmo pela perda de unidades em combate (morrendo gloriosamente). Blood Rage combina a profundidade tática do drafting com miniaturas impressionantes e uma temática forte de combate épico.",
+    "link": "https://ludopedia.com.br/jogo/blood-rage",
+    "tags": [
+      "drafting",
+      "controle de área",
+      "temático",
+      "miniaturas"
+    ]
+  },
+  {
+    "id": "patchwork",
+    "nome": "Patchwork",
+    "ano-criacao": 2014,
+    "jogadores-min": 2,
+    "jogadores-max": 2,
+    "tempo": 20,
+    "descricao": "Patchwork é um elegante jogo de estratégia para dois jogadores, baseado na mecânica de Tetris e gerenciamento de tempo/recursos. Os jogadores competem para costurar o edredom mais esteticamente agradável e com mais pontos. Eles compram peças de tecido de tamanhos e formas variadas (patches) e tentam encaixá-las perfeitamente em seu tabuleiro pessoal 9x9. O recurso principal é o botão (moeda e pontos de vitória), e o recurso secundário é o tempo. A gestão do tempo é crucial, pois o jogador que está mais atrás no trilho de tempo joga novamente. Patchwork é um quebra-cabeça viciante, sendo um dos melhores títulos de 2 jogadores, combinando tática de encaixe e decisões econômicas sobre custo versus benefício temporal de cada peça.",
+    "link": "https://www.mundogalapagos.com.br/patchwork/produto/PTW001",
+    "tags": [
+      "abstrato",
+      "2 jogadores",
+      "estratégia",
+      "puzzle"
+    ]
+  },
+  {
+    "id": "tzolkin-the-mayan-calendar",
+    "nome": "Tzolk'in: The Mayan Calendar",
+    "ano-criacao": 2012,
+    "jogadores-min": 2,
+    "jogadores-max": 4,
+    "tempo": 90,
+    "descricao": "Tzolk'in é um Eurogame complexo de alocação de trabalhadores, famoso pelo uso inovador de engrenagens de plástico interligadas que giram a cada rodada. Os jogadores colocam seus trabalhadores nas engrenagens e, à medida que elas giram, os trabalhadores são transportados para diferentes espaços de ação que se tornam progressivamente mais poderosos. O desafio está no planejamento temporal: quando colocar um trabalhador (custo) e quanto tempo esperar para colhê-lo (benefício). Os jogadores competem para coletar recursos, construir edifícios, adorar deuses e avançar nos calendários de cultura e milho. É um jogo altamente estratégico que exige visão de longo prazo e otimização das ações no ritmo implacável do calendário maia.",
+    "link": "https://devir.com.br/tzolkin/",
+    "tags": [
+      "eurogame",
+      "alocação de trabalhadores",
+      "estratégia",
+      "recursos"
+    ]
+  },
+  {
+    "id": "eldritch-horror",
+    "nome": "Eldritch Horror",
+    "ano-criacao": 2013,
+    "jogadores-min": 1,
+    "jogadores-max": 8,
+    "tempo": 180,
+    "descricao": "Eldritch Horror é um épico jogo cooperativo de aventura e horror, onde os jogadores viajam pelo mundo na década de 1920 para impedir que um Antigo (um deus cósmico) acorde e destrua a humanidade. Cada investigador deve resolver Mistérios em locais exóticos, fechando Portais dimensionais e combatendo monstros lovecraftianos. O jogo é conhecido por sua rica narrativa, onde cada carta de Encontro conta uma história única, e pela constante sensação de crise global, com a ameaça do Antigo se tornando cada vez mais real. É um desafio temático e envolvente, perfeito para grupos que amam histórias de horror e desejam uma experiência cooperativa longa e atmosférica.",
+    "link": "https://ludopedia.com.br/jogo/eldritch-horror",
+    "tags": [
+      "cooperativo",
+      "temático",
+      "horror",
+      "aventura"
+    ]
+  },
+  {
+    "id": "puerto-rico",
+    "nome": "Puerto Rico",
+    "ano-criacao": 2002,
+    "jogadores-min": 3,
+    "jogadores-max": 5,
+    "tempo": 90,
+    "descricao": "Puerto Rico é um marco dos Eurogames, onde os jogadores assumem os papéis de fazendeiros e comerciantes na ilha caribenha. O jogo utiliza a mecânica de seleção de papéis (Role Selection). A cada rodada, o jogador ativo escolhe um papel (como Construtor, Capataz ou Comerciante), e todos os outros jogadores executam uma versão menos poderosa dessa ação. O desafio está em escolher o papel que beneficia você maximamente, mas que não oferece uma vantagem esmagadora aos seus oponentes. O objetivo é cultivar colheitas, construir edifícios de processamento e enviar mercadorias de volta à Europa. É um jogo altamente competitivo e cerebral, focado na eficiência e na otimização de produção e pontuação.",
+    "link": "https://ludopedia.com.br/jogo/puerto-rico",
+    "tags": [
+      "eurogame",
+      "seleção de papéis",
+      "estratégia",
+      "recursos"
+    ]
+  },
+  {
+    "id": "twilight-imperium-4e",
+    "nome": "Twilight Imperium (Quarta Edição)",
+    "ano-criacao": 2017,
+    "jogadores-min": 3,
+    "jogadores-max": 6,
+    "tempo": 120,
+    "descricao": "Twilight Imperium (TI4) é o ápice dos jogos de estratégia 4X (Explorar, Expandir, Explorar, Exterminar). Os jogadores controlam uma das dezessete facções galácticas únicas, competindo pela supremacia política e militar em uma galáxia vasta e em constante mudança. O jogo é notório por sua duração épica (podendo facilmente exceder 6 horas) e sua profundidade estratégica que abrange diplomacia, comércio, pesquisa tecnológica e combate maciço. A vitória é alcançada acumulando pontos de vitória através de objetivos públicos e secretos, e a interação constante no Conselho de Lãmina (onde tratados e leis galácticas são votados) garante uma experiência intensa, política e inesquecível.",
+    "link": "https://www.mundogalapagos.com.br/jogo-de-tabuleiro-twilight-imperium/produto/TWI001",
+    "tags": [
+      "estratégia",
+      "4x",
+      "épico",
+      "negociação",
+      "guerra"
+    ]
+  }
+]

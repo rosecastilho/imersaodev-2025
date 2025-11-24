@@ -1,0 +1,478 @@
+:root {
+    --primary-color: #ff6b6b; /* Vermelho/Laranja de destaque */
+    --background-dark: #1f2128; /* Fundo principal escuro */
+    --card-dark: #2c2f37; /* Fundo do cartão/sidebar */
+    --text-light: #f5f6fa; /* Texto principal claro */
+    --text-secondary: #a0a0a0; /* Texto secundário/meta */
+    --border-radius-base: 8px;
+}
+
+/* Reset Básico e Tema Escuro */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--background-dark);
+    color: var(--text-light);
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 20px 40px;
+}
+
+/* Barra de Navegação (Header) */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background-color: var(--card-dark);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: var(--primary-color);
+}
+
+.nav-links a {
+    color: var(--text-light);
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 0.95rem;
+    transition: color 0.2s;
+}
+
+.nav-links a:hover {
+    color: var(--primary-color);
+}
+
+.btn-cta {
+    background-color: var(--primary-color);
+    padding: 8px 15px;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+/* Seção de Busca Superior */
+.top-search {
+    padding: 30px 0;
+}
+
+.search-bar-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.search-input-group {
+    display: flex;
+    flex-grow: 1;
+    max-width: 500px;
+    border-radius: 50px;
+    overflow: hidden;
+    background-color: var(--card-dark);
+    margin-right: 20px;
+}
+
+.search-input-group input {
+    flex-grow: 1;
+    padding: 12px 20px;
+    border: none;
+    font-size: 1rem;
+    outline: none;
+    background: transparent;
+    color: var(--text-light);
+}
+
+.search-input-group input::placeholder {
+    color: var(--text-secondary);
+}
+
+.search-input-group button {
+    background-color: var(--card-dark);
+    color: var(--text-secondary);
+    border: none;
+    padding: 12px 18px;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+.search-icons i {
+    font-size: 1.2rem;
+    color: var(--text-secondary);
+    margin-left: 20px;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+.search-icons i:hover {
+    color: var(--primary-color);
+}
+
+/* Layout de Conteúdo Principal (Sidebar + Featured) */
+.content-layout {
+    display: grid;
+    grid-template-columns: 250px 1fr; /* Largura fixa para sidebar e restante para conteúdo */
+    gap: 30px;
+    padding-top: 20px;
+}
+
+/* Sidebar de Categorias */
+.sidebar-categories {
+    background-color: var(--card-dark);
+    border-radius: var(--border-radius-base);
+    padding: 20px;
+    height: fit-content;
+}
+
+.sidebar-categories h3 {
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+    color: var(--text-light);
+}
+
+.category-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.category-item {
+    display: flex;
+    align-items: center;
+    padding: 10px 15px;
+    margin: 5px 0;
+    color: var(--text-secondary);
+    text-decoration: none;
+    border-radius: 4px;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.category-item i {
+    margin-right: 10px;
+    font-size: 1rem;
+}
+
+.category-item:hover {
+    background-color: rgba(255, 107, 107, 0.1); /* Um hover suave */
+    color: var(--text-light);
+}
+
+.category-item.active {
+    background-color: var(--primary-color);
+    color: var(--card-dark); /* Texto escuro no botão ativo */
+    font-weight: bold;
+}
+
+/* Seção de Destaques */
+.featured-section h2 {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+}
+
+.game-card-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+/* Cartão de Jogo */
+.game-card {
+    background-color: var(--card-dark);
+    border-radius: var(--border-radius-base);
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    transition: transform 0.2s;
+}
+
+.game-card:hover {
+    transform: translateY(-3px);
+}
+
+.card-image-wrapper {
+    position: relative;
+    height: 180px; /* Altura da imagem */
+    overflow: hidden;
+}
+
+.game-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.game-rank {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background-color: rgba(0, 0, 0, 0.7);
+    color: white;
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-size: 0.8rem;
+}
+
+.game-rank i {
+    color: gold;
+    margin-right: 5px;
+}
+
+.card-info {
+    padding: 15px;
+}
+
+.card-info h4 {
+    font-size: 1.1rem;
+    margin-bottom: 5px;
+}
+
+.game-desc {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    margin-bottom: 10px;
+    height: 72px; /* Aumentado para ~4 linhas */
+    overflow: hidden;
+}
+
+.game-meta {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+}
+
+.game-meta i {
+    margin-right: 5px;
+    color: var(--primary-color);
+}
+
+/* Filtros Rápidos */
+/* .quick-filter-title {
+    text-align: center;
+    font-size: 1.1rem;
+    color: var(--text-secondary);
+    margin-top: 20px;
+    margin-bottom: 15px; */
+/* } */
+
+.quick-filter {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.quick-filter-btn {
+    background-color: var(--card-dark);
+    color: var(--text-secondary);
+    border: 1px solid var(--card-dark);
+    padding: 8px 15px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: all 0.2s ease;
+}
+
+.quick-filter-btn:hover {
+    background-color: rgba(255, 107, 107, 0.1); /* Um hover suave */
+    color: var(--text-light);
+}
+
+.quick-filter-btn.active {
+    background-color: var(--primary-color);
+    color: var(--card-dark);
+    border-color: var(--primary-color);
+}
+
+/* Responsividade Básica */
+@media (max-width: 1200px) {
+    .game-card-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 900px) {
+    .content-layout {
+        grid-template-columns: 1fr; /* Pilha categorias e conteúdo */
+    }
+
+    .sidebar-categories {
+        padding: 15px;
+    }
+
+    .game-card-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .container {
+        padding: 10px;
+    }
+    .navbar {
+        padding: 10px 15px;
+    }
+    .nav-links {
+        display: none; /* Simplifica a navegação em mobile */
+    }
+    .search-bar-center {
+        flex-direction: column;
+    }
+    .search-input-group {
+        margin-right: 0;
+        margin-bottom: 15px;
+        width: 100%;
+        max-width: none;
+    }
+}
+/* --- Estilos do Modal --- */
+
+/* O container principal do modal, inicialmente oculto */
+.modal {
+    display: none; /* Começa escondido */
+    position: fixed; /* Fica fixo na tela, mesmo com rolagem */
+    z-index: 1000; /* Garante que fique na frente de tudo */
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto; /* Permite rolagem se o conteúdo for grande */
+    align-items: center;
+    justify-content: center;
+}
+
+/* Classe para ativar a exibição do modal */
+.modal.active {
+    display: flex;
+}
+
+/* Fundo escurecido semi-transparente */
+.modal-backdrop {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    z-index: -1; /* Fica atrás do conteúdo do modal */
+}
+
+/* O conteúdo principal do modal (a caixa branca) */
+.modal-content {
+    position: relative;
+    background-color: #fefefe;
+    margin: auto;
+    padding: 30px;
+    border-radius: 12px;
+    width: 90%;
+    max-width: 800px; /* Largura máxima */
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    animation: slide-down 0.3s ease-out;
+}
+
+/* Animação de entrada */
+@keyframes slide-down {
+    from {
+        transform: translateY(-30px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* Botão de fechar (o 'X') */
+.modal-close {
+    color: #aaa;
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.modal-close:hover,
+.modal-close:focus {
+    color: #000;
+}
+
+/* Layout interno do modal */
+.modal-body {
+    display: flex;
+    gap: 25px;
+}
+
+.modal-game-image {
+    width: 250px;
+    height: auto;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.modal-game-info {
+    flex: 1;
+}
+
+/* Estilo para o título do jogo dentro do modal */
+#modalGameTitle {
+    color: #333; /* Cor escura para melhor legibilidade */
+    margin-bottom: 5px; /* Pequeno ajuste de espaçamento */
+}
+
+.modal-game-meta {
+    display: flex;
+    gap: 20px;
+    color: #555;
+    margin: 15px 0;
+    font-size: 0.9rem;
+}
+
+#modalGameDescription {
+    line-height: 1.6;
+    color: #333;
+    white-space: pre-wrap; /* Respeita as quebras de linha da descrição */
+}
+
+/* Botão de compra */
+.btn-buy {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: var(--primary-color, #007bff); /* Usa a cor primária se definida */
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.2s;
+}
+
+.btn-buy:hover {
+    background-color: var(--primary-dark-color, #0056b3);
+}
+
+/* Responsividade para telas menores */
+@media (max-width: 768px) {
+    .modal-body {
+        flex-direction: column;
+        align-items: center;
+    }
+    .modal-game-image {
+        width: 100%;
+        max-width: 200px;
+    }
+}
